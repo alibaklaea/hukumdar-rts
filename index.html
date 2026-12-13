@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="tr">
   <head>
     <meta charset="UTF-8" />
@@ -14,8 +14,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Alegreya+Sans:wght@400;600;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
     <title>Hükümdar · Gerçek Zamanlı</title>
-    <script type="module" crossorigin src="/hukumdar-rts/assets/index-BCKjIZxD.js"></script>
-    <link rel="stylesheet" crossorigin href="/hukumdar-rts/assets/index-KJ5of2cj.css">
+    <script type="module" crossorigin src="/hukumdar-rts/assets/index-CvLInUOs.js"></script>
+    <link rel="stylesheet" crossorigin href="/hukumdar-rts/assets/index-D1--6plg.css">
   </head>
   <body>
     <main id="app">
@@ -26,38 +26,39 @@
       <section id="setup">
         <div class="setup-card">
           <img class="logo" src="assets/marka/logo-A-yazi.png" alt="HÜKÜMDAR" />
-          <p class="sub">Ötüken Yaylası’nda obanı büyüt: sürünü güt, demiri döv, ordunu yetiştir. Yabanda maceralara atıl, efsanevi Börü ile güven bağı kur. Yayla 3 diyara ve 9 yurda bölünmüş; yurdun <b>balbal taşını</b> tutan o yurdun hâkimi olur. Her boyun yalnızca kendisinin bildiği bir <b>gizli hedefi</b> var (bir diyarı fethet, iki yurdu al…): ilk tamamlayan kazanır. Kimse tamamlayamazsa süre sonunda en çok <b>Kut</b>’u toplayan, ya da rakip otağı düşüren kazanır.</p>
-          <h3>Zorluk</h3>
-          <div class="sure zorluk"><button data-zorluk="kolay">Kolay</button><button data-zorluk="orta" class="on">Orta</button><button data-zorluk="zor">Zor</button></div>
+          <div id="dil-sec"></div>
+          <p class="sub" data-i18n>Ötüken Yaylası’nda obanı büyüt: sürünü güt, demiri döv, ordunu yetiştir. Yabanda maceralara atıl, efsanevi Börü ile güven bağı kur. Yayla 3 diyara ve 9 yurda bölünmüş; yurdun <b>balbal taşını</b> tutan o yurdun hâkimi olur. Her boyun yalnızca kendisinin bildiği bir <b>gizli hedefi</b> var (bir diyarı fethet, iki yurdu al…): ilk tamamlayan kazanır. Kimse tamamlayamazsa süre sonunda en çok <b>Kut</b>’u toplayan, ya da rakip otağı düşüren kazanır.</p>
+          <h3 data-i18n>Zorluk</h3>
+          <div class="sure zorluk"><button data-zorluk="kolay" data-i18n>Kolay</button><button data-zorluk="orta" class="on" data-i18n>Orta</button><button data-zorluk="zor" data-i18n>Zor</button></div>
           <p id="rakip-bilgi" class="rakip-bilgi"></p>
-          <h3>Maç süresi</h3>
-          <div class="sure"><button data-sure="10">10 dk</button><button data-sure="15" class="on">15 dk</button><button data-sure="20">20 dk</button><button data-sure="30">30 dk</button></div>
+          <h3 data-i18n>Maç süresi</h3>
+          <div class="sure"><button data-sure="10" data-i18n>10 dk</button><button data-sure="15" class="on" data-i18n>15 dk</button><button data-sure="20" data-i18n>20 dk</button><button data-sure="30" data-i18n>30 dk</button></div>
           <ul class="howto">
-            <li class="mouse-only"><b>Tıkla</b> ya da <b>kutu çiz</b>: birlik seç · <b>Çift tık</b>: aynı türden hepsi</li>
-            <li class="mouse-only"><b>Sağ tık</b>: yürü, saldır, topla (ağaç, maden, koyun), inşa et</li>
-            <li class="mouse-only">Kamera: fareyi <b>ekran kenarına</b> götür, <b>mini haritaya</b> tıkla, <b>tekerlek</b> ile yaklaş</li>
-            <li>Taktikler ve yapılar: alttaki panelde <b>düğmeler</b> (Saldırarak İlerle, Turan Taktiği…)</li>
-            <li class="touch-only"><b>Dokun</b>: seç · seçiliyken yere ya da hedefe dokun: komut · tek parmak kaydır · iki parmak yakınlaş/döndür</li>
+            <li class="mouse-only" data-i18n><b>Tıkla</b> ya da <b>kutu çiz</b>: birlik seç · <b>Çift tık</b>: aynı türden hepsi</li>
+            <li class="mouse-only" data-i18n><b>Sağ tık</b>: yürü, saldır, topla (ağaç, maden, koyun), inşa et</li>
+            <li class="mouse-only" data-i18n>Kamera: fareyi <b>ekran kenarına</b> götür, <b>mini haritaya</b> tıkla, <b>tekerlek</b> ile yaklaş</li>
+            <li data-i18n>Taktikler ve yapılar: alttaki panelde <b>düğmeler</b> (Saldırarak İlerle, Turan Taktiği…)</li>
+            <li class="touch-only" data-i18n><b>Dokun</b>: seç · seçiliyken yere ya da hedefe dokun: komut · tek parmak kaydır · iki parmak yakınlaş/döndür</li>
             <li style="display:none"><b>Telefonda:</b> dokun = seç, seçiliyken başka yere dokun = komut · tek parmak kaydır · iki parmak yakınlaş/döndür</li>
           </ul>
-          <button id="btn-basla" class="gold big">Göçe Başla</button>
-          <div class="surum">sürüm 16 · 3B koyun ve Tepegöz · Han Yolu · Günün Akını</div>
+          <button id="btn-basla" class="gold big" data-i18n>Göçe Başla</button>
+          <div class="surum">sürüm 17 · 12 dil · Çevrim İçi (sohbetsiz)</div>
         </div>
       </section>
 
       <section id="hud">
         <div id="top">
           <div id="res"></div>
-          <div id="center"><button id="btn-hedef">Gizli Hedefim <i id="hedef-bar"></i></button><div id="kut"></div><div id="yurtsay"></div><div id="clock">30:00</div><div id="kutstone"></div></div>
+          <div id="center"><button id="btn-hedef" data-i18n>Gizli Hedefim <i id="hedef-bar"></i></button><div id="kut"></div><div id="yurtsay"></div><div id="clock">30:00</div><div id="kutstone"></div></div>
         </div>
         <canvas id="mini" width="200" height="200"></canvas>
         <div id="quick">
-          <button data-cmd="q-coban" title="Boşta duran çobanı bul">👤 Boştaki Çoban</button>
-          <button data-cmd="q-ordu" title="Bütün savaşçıları seç">⚔ Tüm Ordu</button>
-          <button data-cmd="q-otag" title="Kamerayı otağa götür">⛺ Otağ</button>
+          <button data-cmd="q-coban" title="Boşta duran çobanı bul" data-i18n-title data-i18n>👤 Boştaki Çoban</button>
+          <button data-cmd="q-ordu" title="Bütün savaşçıları seç" data-i18n-title data-i18n>⚔ Tüm Ordu</button>
+          <button data-cmd="q-otag" title="Kamerayı otağa götür" data-i18n-title data-i18n>⛺ Otağ</button>
           <span class="sep"></span>
-          <button data-cmd="q-sol" title="Kamerayı döndür">⟲</button><button data-cmd="q-sag" title="Kamerayı döndür">⟳</button>
-          <button data-cmd="q-yakin" title="Yaklaş">＋</button><button data-cmd="q-uzak" title="Uzaklaş">－</button>
+          <button data-cmd="q-sol" title="Kamerayı döndür" data-i18n-title data-i18n>⟲</button><button data-cmd="q-sag" title="Kamerayı döndür" data-i18n-title data-i18n>⟳</button>
+          <button data-cmd="q-yakin" title="Yaklaş" data-i18n-title data-i18n>＋</button><button data-cmd="q-uzak" title="Uzaklaş" data-i18n-title data-i18n>－</button>
         </div>
         <div id="panel"></div>
       </section>
@@ -67,7 +68,7 @@
       <div id="toast"></div>
       <div id="adv" class="modal"></div>
       <div id="hedef" class="modal"></div>
-      <div id="end" class="modal"><div class="adv-card"><small>Maç bitti</small><h2 id="end-title"></h2><p id="end-text"></p><div id="end-odul"></div><div class="adv-ch"><button id="btn-paylas"><b>Paylaş</b></button><button id="btn-yeni"><b>Yeni maç</b></button></div></div></div>
+      <div id="end" class="modal"><div class="adv-card"><small data-i18n>Maç bitti</small><h2 id="end-title"></h2><p id="end-text"></p><div id="end-odul"></div><div class="adv-ch"><button id="btn-paylas"><b data-i18n>Paylaş</b></button><button id="btn-yeni"><b data-i18n>Yeni maç</b></button></div></div></div>
       <div id="credits">Börü modeli: “Fox” — PixelMannen (CC0) & tomkranis (CC-BY 4.0), Khronos glTF örnekleri · Karakter/ağaç: KayKit (CC0)</div>
     </main>
   </body>
